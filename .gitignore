@@ -8,3 +8,4 @@ playwright/.auth/
 .env
 .env.*
 !.env.example
+.auth/

@@ -33,9 +33,9 @@ test('login with invalid credentials', async ({ page }) => {
 
 
 test('login with empty credentials', async ({ page }) => {
-  const loginPage = new LoginPage(page); 
+  const loginPage = new LoginPage(page);
   await loginPage.goto();
-await loginPage.login('', '');
+  await loginPage.login('', '');
 
   await expect(page.getByText('Required').nth(0)).toBeVisible();
   await expect(page.getByText('Required').nth(1)).toBeVisible();
